@@ -277,7 +277,7 @@ export default function EditProfile({
       setToast({
         type: 'error',
         message:
-          'Seu perfil foi salvo, mas o gênero ainda não pode ser gravado (falta a coluna no banco). Rode o SQL de migração 20261114_profiles_gender.sql.',
+          'Seu perfil foi salvo, mas o gênero não pôde ser gravado agora. Tente de novo mais tarde.',
       });
     } else {
       setToast({ type: 'success', message: 'Perfil atualizado.' });

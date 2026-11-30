@@ -64,7 +64,7 @@ export default function PlansScreen({ user, onBack }) {
       setToast({
         type: 'error',
         message:
-          'O plano ainda não está no banco. Rode o SQL de consolidação do briefing no Supabase.',
+          'Este plano ainda não está disponível. Tente de novo mais tarde.',
       });
       return;
     }
@@ -176,8 +176,7 @@ export default function PlansScreen({ user, onBack }) {
 
         {usingFallback && (
           <div className="mb-4 rounded-2xl border border-amber-700/25 bg-amber-950/20 px-4 py-3 text-[11px] text-amber-200/70 leading-relaxed">
-            Exibindo a prévia dos planos. Rode o SQL de consolidação do briefing
-            no Supabase para habilitar a seleção.
+            Prévia dos planos. A assinatura será liberada em breve.
           </div>
         )}
 

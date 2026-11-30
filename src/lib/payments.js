@@ -18,7 +18,7 @@ export async function createCheckoutSession({ plan, user }) {
     return {
       status: 'unavailable',
       message:
-        'O plano ainda não está disponível no banco. Rode o SQL de consolidação do briefing no Supabase.',
+        'Este plano ainda não está disponível. Tente de novo mais tarde.',
     };
   }
 
