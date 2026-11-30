@@ -435,8 +435,7 @@ export default function Explore({
 
       {genderFilterInactive && (
         <div className="max-w-md mx-auto w-full mb-3 rounded-2xl border border-amber-700/30 bg-amber-950/20 px-4 py-2.5 text-[10px] text-amber-200/80 leading-relaxed">
-          O filtro “O que você deseja ver?” será ativado assim que a coluna gender
-          for criada no Supabase (SQL 20261114_profiles_gender.sql).
+          O filtro “O que você deseja ver?” estará disponível em breve.
         </div>
       )}
 

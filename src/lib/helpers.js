@@ -135,7 +135,7 @@ export function friendlyError(error) {
     /column .* does not exist/i.test(message) ||
     /could not find the '.*' column/i.test(message)
   ) {
-    return 'O banco de dados ainda não foi atualizado. Rode o SQL de consolidação do briefing no Supabase.';
+    return 'Não foi possível concluir agora. Tente de novo em instantes.';
   }
 
   if (
@@ -144,11 +144,11 @@ export function friendlyError(error) {
     /relation .* does not exist/i.test(message) ||
     /could not find the table/i.test(message)
   ) {
-    return 'Uma tabela necessária ainda não existe. Rode o SQL de consolidação do briefing no Supabase.';
+    return 'Não foi possível concluir agora. Tente de novo em instantes.';
   }
 
   if (code === '42501' || /row-level security/i.test(message)) {
-    return 'Ação bloqueada pela política de segurança. Verifique as permissões (RLS) no Supabase.';
+    return 'Você não tem permissão para fazer isso.';
   }
 
   if (/duplicate key/i.test(message)) {

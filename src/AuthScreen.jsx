@@ -76,7 +76,7 @@ function translateAuthError(message) {
     return 'Este e-mail já tem uma conta. Use "Já tenho conta".';
   }
   if (/password should be at least/i.test(message)) {
-    return 'A senha precisa ter pelo menos 6 caracteres.';
+    return 'A senha precisa ter pelo menos 8 caracteres.';
   }
   if (/email not confirmed/i.test(message)) {
     return 'Confirme seu e-mail antes de entrar.';
@@ -137,8 +137,8 @@ export default function AuthScreen({ onBack, initialMode = 'login' }) {
       setMessageType('error');
       return;
     }
-    if (!isLogin && password.length < 6) {
-      setMessage('A senha precisa ter pelo menos 6 caracteres.');
+    if (!isLogin && password.length < 8) {
+      setMessage('A senha precisa ter pelo menos 8 caracteres.');
       setMessageType('error');
       return;
     }

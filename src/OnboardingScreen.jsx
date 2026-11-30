@@ -166,9 +166,7 @@ export default function OnboardingScreen({ session }) {
           </p>
           {genderPending && (
             <p className="mb-6 rounded-2xl border border-amber-700/30 bg-amber-950/20 px-4 py-3 text-[11px] text-amber-200/80 leading-relaxed">
-              Sua conta foi criada, mas a coluna de gênero ainda não foi criada no
-              banco do Supabase. Rode o SQL de migração (20261114_profiles_gender.sql)
-              para ativar o gênero e o filtro.
+              Sua conta foi criada. O gênero e o filtro por gênero serão ativados em breve.
             </p>
           )}
           <button

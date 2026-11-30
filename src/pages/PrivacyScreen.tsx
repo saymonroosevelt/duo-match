@@ -98,8 +98,8 @@ export default function PrivacyScreen({
     event.preventDefault();
     if (changingPassword) return;
 
-    if (newPassword.length < 6) {
-      setPasswordMessage('A nova senha precisa ter pelo menos 6 caracteres.');
+    if (newPassword.length < 8) {
+      setPasswordMessage('A nova senha precisa ter pelo menos 8 caracteres.');
       return;
     }
     if (newPassword !== confirmPassword) {

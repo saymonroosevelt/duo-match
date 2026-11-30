@@ -29,7 +29,7 @@ export async function uploadAvatar(file, userId) {
   if (error) {
     if (/bucket/i.test(error.message)) {
       throw new Error(
-        'O bucket de fotos ainda não foi criado. Rode o SQL de consolidação do briefing no Supabase.',
+        'Não foi possível enviar a foto agora. Tente de novo em instantes.',
       );
     }
     throw error;
